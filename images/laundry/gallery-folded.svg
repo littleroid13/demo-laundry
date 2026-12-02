@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#dde1ff"/>
+  <rect x="250" y="180" width="300" height="200" rx="24" fill="#1e40af" opacity="0.12"/>
+  <text x="400" y="275" font-family="Arial, sans-serif" font-size="16" fill="#1e40af" text-anchor="middle" opacity="0.5">Pakaian Bersih &amp; Terlipat Rapi</text>
+  <text x="400" y="310" font-family="Arial, sans-serif" font-size="12" fill="#1e40af" text-anchor="middle" opacity="0.3">Replace with actual photo</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e2e8f0"/>
+  <rect x="280" y="190" width="240" height="180" rx="20" fill="#94a3b8" opacity="0.25"/>
+  <circle cx="355" cy="255" r="22" fill="#64748b" opacity="0.35"/>
+  <path d="M300 345 L370 280 L420 325 L455 295 L500 345 Z" fill="#64748b" opacity="0.35"/>
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="14" fill="#475569" text-anchor="middle" opacity="0.6">Hero Image (800×600)</text>
+</svg>
